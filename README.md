@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hi, I'm Guzmán — Builder @ Skyaia Pyramid
 
-<!--
-**Forwarduy/Forwarduy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm focused on open-source tools for AI + marketing automation. Founder of Forward Media SRL (UY).
 
-Here are some ideas to get you started:
+**Currently building:**
+> **Project Jaguar** — Open-source AI platform to automate strategic planning, doc generation & business workflows with multi-agent systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** Python | TypeScript | Next.js | LangChain | n8n | Supabase
+
+**What I do:**
+- AI agents for business operations
+- Marketing automation tools
+- Open-source templates for entrepreneurs
+
+**Featured:**
+- [Project-Jaguar](./Project-Jaguar) — Multi-agent platform for strategic planning (WIP)
+
+**Find me:**
+- Website: skyaiapyramid.com
+- Montevideo, UY — GMT-3
+- Email: forwarduruguay@gmail.com
+
+> Building in public. Let's connect.
+
